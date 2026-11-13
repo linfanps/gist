@@ -1,6 +1,6 @@
-# AI — Claude、ChatGPT、Apple Intelligence 域名，供 main.conf 以 RULE-SET 引用。
+# AI — Claude、ChatGPT 域名，供 main.conf 以 RULE-SET 引用。
 # 规则不带策略后缀，策略由引用方指定。
-# Claude 与 Apple Intelligence 摘自 https://github.com/iab0x00/ProxyRules 的 Rule/AI.txt，
+# Claude 摘自 https://github.com/iab0x00/ProxyRules 的 Rule/AI.txt，
 # ChatGPT 取自 https://github.com/blackmatrix7/ios_rule_script 的 Shadowrocket/OpenAI/OpenAI.list。
 
 # Claude
@@ -52,12 +52,3 @@ DOMAIN-KEYWORD,openai
 IP-CIDR,24.199.123.28/32,no-resolve
 IP-CIDR,64.23.132.171/32,no-resolve
 IP-ASN,20473,no-resolve
-
-# Apple Intelligence
-DOMAIN-SUFFIX,smoot.apple.com
-DOMAIN,apple-relay.apple.com
-DOMAIN,apple-relay.cloudflare.com
-DOMAIN,apple-relay.fastly-edge.com
-DOMAIN,cp4.cloudflare.com
-DOMAIN,gspe1-ssl.ls.apple.com
-DOMAIN,guzzoni.apple.com
